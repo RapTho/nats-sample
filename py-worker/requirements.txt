@@ -1,0 +1,5 @@
+# Core NATS client (asyncio‑based)
+nats-py==2.12.0
+
+# Load .env files easily
+python-dotenv==1.2.1

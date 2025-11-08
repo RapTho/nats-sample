@@ -1,0 +1,27 @@
+{
+  "name": "ts-producer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/produce.ts"
+  },
+  "dependencies": {
+    "nats": "^2.29.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/local-transcription/mq.git"
+  },
+  "author": "Raphael Tholl",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/local-transcription/mq/issues"
+  },
+  "homepage": "https://github.com/local-transcription/mq#readme"
+}
